@@ -1,0 +1,123 @@
+{
+  "examples": [
+    {
+      "name": "Search Python repositories",
+      "tool": "search_repos",
+      "arguments": {
+        "username": "octocat",
+        "query": "language:python"
+      },
+      "description": "Search for Python repositories by the user 'octocat'"
+    },
+    {
+      "name": "Search repositories with 'mcp' in name",
+      "tool": "search_repos",
+      "arguments": {
+        "query": "mcp in:name"
+      },
+      "description": "Find repositories that have 'mcp' in their name"
+    },
+    {
+      "name": "Get VS Code open issues",
+      "tool": "get_repo_issues",
+      "arguments": {
+        "repo": "microsoft/vscode"
+      },
+      "description": "Get the current open issues from Microsoft VS Code repository"
+    },
+    {
+      "name": "Get React all issues",
+      "tool": "get_repo_issues",
+      "arguments": {
+        "repo": "facebook/react",
+        "state": "all"
+      },
+      "description": "Get all issues (open and closed) from Facebook React repository"
+    },
+    {
+      "name": "Search TODO comments in React",
+      "tool": "search_code",
+      "arguments": {
+        "repo": "facebook/react",
+        "query": "TODO"
+      },
+      "description": "Search for TODO comments in the React repository"
+    },
+    {
+      "name": "Search function definitions in Node.js",
+      "tool": "search_code",
+      "arguments": {
+        "repo": "nodejs/node",
+        "query": "function createServer"
+      },
+      "description": "Search for function definitions in Node.js repository"
+    },
+    {
+      "name": "Search for imports in Express",
+      "tool": "search_code",
+      "arguments": {
+        "repo": "expressjs/express",
+        "query": "import"
+      },
+      "description": "Search for import statements in Express.js repository"
+    },
+    {
+      "name": "Search React hooks",
+      "tool": "search_code",
+      "arguments": {
+        "repo": "facebook/react",
+        "query": "useState"
+      },
+      "description": "Search for useState hook usage in React"
+    },
+    {
+      "name": "Find configuration files",
+      "tool": "search_code",
+      "arguments": {
+        "repo": "microsoft/vscode",
+        "query": "package.json"
+      },
+      "description": "Search for package.json files in VS Code repository"
+    },
+    {
+      "name": "Search documentation",
+      "tool": "search_code",
+      "arguments": {
+        "repo": "nodejs/node",
+        "query": "README.md"
+      },
+      "description": "Search for README files in Node.js repository"
+    }
+  ],
+  "sample_requests": [
+    {
+      "request": {
+        "tool": "search_repos",
+        "arguments": {
+          "username": "torvalds",
+          "query": "language:c"
+        }
+      },
+      "description": "Search for C repositories by Linus Torvalds"
+    },
+    {
+      "request": {
+        "tool": "search_repos",
+        "arguments": {
+          "query": "stars:>1000 language:typescript"
+        }
+      },
+      "description": "Search for popular TypeScript repositories with >1000 stars"
+    },
+    {
+      "request": {
+        "tool": "get_repo_issues",
+        "arguments": {
+          "repo": "vercel/next.js",
+          "state": "open"
+        }
+      },
+      "description": "Get open issues from Next.js repository"
+    }
+  ]
+}
